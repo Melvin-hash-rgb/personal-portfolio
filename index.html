@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Melvin — Web & Full-Stack .NET Developer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="container nav-content">
+            <a href="#" class="logo">Melvin<span>.dev</span></a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-content">
+                <p class="badge">Open to Internships & Opportunities — Montreal, QC</p>
+                <h1>Hi, I'm <span>Melvin</span>.<br>Web & Full-Stack .NET Developer</h1>
+                <p class="subtitle">
+                    I build clean, responsive web interfaces and secure Back-End applications using HTML5, CSS3, C#, ASP.NET Core, and SQL databases.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View My Projects</a>
+                    <a href="https://github.com" target="_blank" class="btn btn-secondary">My GitHub</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section">
+            <div class="container">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-card">
+                    <p>
+                        Based in <strong>Montreal, Canada</strong>, I specialize in building end-to-end web applications — from responsive front-end interfaces in <strong>HTML5 & CSS3</strong> to robust back-end architectures in <strong>C# (.NET 10)</strong>.
+                    </p>
+                    <p>
+                        I place a strong emphasis on <strong>application security</strong> (cryptographic hashing, session management, API key protection) and <strong>Cloud deployment</strong> (Docker, PostgreSQL, CI/CD).
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="section bg-light">
+            <div class="container">
+                <h2 class="section-title">Technical Skills</h2>
+                <div class="skills-grid">
+                    <article class="skill-card">
+                        <h3>Front-End</h3>
+                        <ul>
+                            <li>Semantic HTML5</li>
+                            <li>CSS3 (Flexbox, Grid, Responsive Design)</li>
+                            <li>UI Design & Web Accessibility</li>
+                        </ul>
+                    </article>
+                    <article class="skill-card">
+                        <h3>Back-End & Databases</h3>
+                        <ul>
+                            <li>C# & .NET 10 / ASP.NET Core</li>
+                            <li>RESTful JSON APIs</li>
+                            <li>PostgreSQL & SQLite (Entity Framework)</li>
+                        </ul>
+                    </article>
+                    <article class="skill-card">
+                        <h3>Security & Cloud</h3>
+                        <ul>
+                            <li>SHA-256 Hashing & HttpOnly Cookies</li>
+                            <li>API Authentication (X-API-Key)</li>
+                            <li>Git, GitHub, Docker & Render</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section">
+            <div class="container">
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="projects-grid">
+
+                    <article class="project-card">
+                        <div class="project-header">
+                            <span class="tag">Full-Stack & Cloud</span>
+                            <h3>Secure Task Manager (.NET 10)</h3>
+                        </div>
+                        <p>
+                            Cloud-deployed web application and REST API featuring SHA-256 password hashing, permanent PostgreSQL (Neon) storage, API key security, and multi-stage Docker containerization.
+                        </p>
+                        <div class="tech-stack">
+                            <span>C# / .NET 10</span>
+                            <span>PostgreSQL</span>
+                            <span>Docker</span>
+                            <span>REST API</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://onrender.com" target="_blank" class="btn btn-primary btn-sm">Live Demo</a>
+                            <a href="https://github.com/gestionnaire-taches-csharp" target="_blank" class="btn btn-secondary btn-sm">GitHub Code</a>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-header">
+                            <span class="tag">HTML5 / CSS3</span>
+                            <h3>Responsive Personal Portfolio</h3>
+                        </div>
+                        <p>
+                            Modern personal portfolio website built with semantic HTML5 and CSS3, utilizing CSS Grid, Flexbox, and custom CSS variables for seamless mobile and desktop viewing.
+                        </p>
+                        <div class="tech-stack">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>Flexbox & Grid</span>
+                            <span>GitHub Pages</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn btn-primary btn-sm">Live Site</a>
+                            <a href="https://github.com" target="_blank" class="btn btn-secondary btn-sm">GitHub Profile</a>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section bg-light">
+            <div class="container contact-box">
+                <h2 class="section-title">Contact Me</h2>
+                <p>Have a project, a question, or an opportunity in Montreal? Feel free to reach out!</p>
+                <form class="contact-form" action="#" method="post">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" placeholder="Your name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="your.email@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Write your message here..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Melvin — Web & Full-Stack Developer in Montreal. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
